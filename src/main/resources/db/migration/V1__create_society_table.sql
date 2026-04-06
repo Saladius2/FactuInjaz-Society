@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS society (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    name VARCHAR(255) NOT NULL,
+    address VARCHAR(500),
+    city VARCHAR(100),
+    postal_code VARCHAR(20),
+    country VARCHAR(100),
+    phone VARCHAR(50),
+    fax VARCHAR(50),
+    email VARCHAR(255),
+    website VARCHAR(255),
+    ice VARCHAR(50) UNIQUE,
+    identifiant_fiscal VARCHAR(50),
+    registre_commerce VARCHAR(50),
+    cnss VARCHAR(50),
+    patente VARCHAR(50),
+    capital_social NUMERIC(15, 2),
+    forme_juridique VARCHAR(50),
+    logo_url VARCHAR(500),
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT now(),
+    updated_at TIMESTAMP WITH TIME ZONE DEFAULT now()
+);
