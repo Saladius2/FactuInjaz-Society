@@ -63,11 +63,11 @@ mvn clean install -DskipTests
 mvn spring-boot:run
 ```
 
-The service starts on **http://localhost:8081**.
+The service starts on **http://localhost:8082**.
 
 ### 4. Access Swagger UI
 
-Open **http://localhost:8081/swagger-ui.html** to explore the API.
+Open **http://localhost:8082/swagger-ui.html** to explore the API.
 
 ## Full Docker Setup
 
@@ -136,7 +136,7 @@ Key properties in `product-web/src/main/resources/application.yml`:
 
 | Property | Default | Description |
 |---|---|---|
-| `server.port` | 8081 | HTTP port |
+| `server.port` | 8082 | HTTP port |
 | `spring.datasource.url` | `jdbc:postgresql://localhost:5432/factuinjaz_product` | DB URL |
 | `spring.datasource.username` | factuinjaz | DB user |
 | `spring.datasource.password` | factuinjaz | DB password |
